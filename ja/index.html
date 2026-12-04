@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>catStudi</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body><a class="skip" href="#main">本文へ移動</a><div class="page"><header><h1 class="brand"><a href="./">catStudi</a></h1><nav aria-label="ページ内の項目"><a href="#privacy">プライバシーポリシー</a><a href="#terms">利用規約</a><a href="#licenses">サードパーティライセンス</a></nav><nav class="languages" aria-label="言語"><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../ja/" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr">Français</a></nav></header><main id="main"><section id="privacy"><h2 id="privacy-policy">プライバシーポリシー</h2>
+<p>catStudi は、個人開発者の yanhao wu が提供するアプリです。読書に関するデータは、できる限りお使いの Mac 上で処理します。ポッドキャストの検索、番組情報の取得、音声の再生では、各サービスの提供元に接続します。このポリシーでは、アプリと、この文書を掲載するウェブサイトについて、それぞれのデータの取扱いを説明します。</p>
+<p>プライバシーに関するお問い合わせは <a href="mailto:BloatMonster@163.com">BloatMonster@163.com</a> までお寄せください。</p>
+<h3 id="1-local-reading-materials">1. 読書データの保存</h3>
+<p>EPUB または PDF を読み込むと、選択した元のファイルは変更せず、アプリが管理する Mac 上のライブラリにコピーを作成します。書名、著者、形式、元のファイル名、その他の閲覧に必要な情報を保存し、文書の識別には SHA-256 を使用します。これは内容を識別するためのもので、ファイルを暗号化する機能はありません。</p>
+<p>ハイライト、引用、メモ、テーマ、色、原文内の位置、作成・更新日時、読書位置、進捗、画面の設定は Mac に保存します。表示言語の設定や、書斎の猫を有効にした場合に選んだ品種と付けた名前も Mac に保存します。現在のアプリにはライブラリ、文書、メモを開発者のサーバーに送信する機能はなく、アカウントやアプリ独自のクラウド同期も提供していません。</p>
+<p>スキャンした PDF の文字認識には、端末上で動作する Apple の Vision を使用します。ページは Mac 上で処理され、保存した引用や位置情報はローカルのメモに含まれることがあります。</p>
+<h3 id="2-images-and-the-collection-wall">2. 画像とコレクションウォール</h3>
+<p>コレクションウォールに追加した画像は、原画像、サムネイルなどとして Mac に保存します。原画像には EXIF などのメタデータが残る場合があります。撮影場所がもともと記録されていれば、その情報も含まれます。アプリはこれらの情報の削除を保証しません。額に入れた画像を差し替えたり元に戻したりするときは、復元用に以前の画像を保持することがあります。</p>
+<p>現在のアプリは、これらの画像を開発者に送信しません。ご自身で共有、書き出し、バックアップを行う場合、作成されたコピーの取扱いは選択したツールやサービスによって異なります。</p>
+<h3 id="3-podcast-searches-and-resource-requests">3. ポッドキャストの検索と配信元への接続</h3>
+<p>ポッドキャスト機能では、次の通信が発生します。</p>
+<ul><li>番組の検索時には、検索語と選択したカタログの地域を Apple の iTunes ディレクトリに送信します。Apple Podcasts のリンクから番組を探すときは、番組 ID と地域を送信します。</li><li>番組をプレビューしたり開いたりすると、配信者またはそのサービス提供元から RSS フィード、アートワークなどを取得します。プレビューしただけでも、番組情報やエピソード情報を Mac に保存することがあります。</li><li>文字起こしを読むときは、配信者が公開しているテキストを取得します。再生時には音声の配信元にデータを要求します。通信は第三者によるリダイレクトや CDN を経由する場合があります。</li></ul>
+<p>カタログの地域は検索対象を選ぶためのものです。初期値は表示言語またはシステムの地域設定から決まる場合があり、GPS の位置情報は使用しません。通信先の事業者には通常、接続元の IP アドレス、日時、リソースのアドレス、リクエストに含まれる検索語・地域・番組 ID が伝わります。アプリは、ポッドキャストの通信でアプリ識別子と、再生に必要な音声データの範囲指定も送信します。現在の実装では、ライブラリ、メモ、画像を添付せず、ログイン用 Cookie や Authorization ヘッダーも付加しません。配信者が指定する URL 自体に、アクセス用の署名やトークンが含まれることがあります。</p>
+<p>こうした通信により、どの番組やエピソードを要求したかを第三者が知る場合があります。各社によるデータの取扱いや保存期間はそれぞれのポリシーに従い、アプリが管理または保証できるものではありません。Apple については <a href="https://www.apple.com/legal/privacy/">Apple のプライバシーポリシー</a>をご覧ください。その他の配信者やサービスについては、各提供元のポリシーをご確認ください。</p>
+<p>ポッドキャスト機能を使うかどうかはご自身で選べます。ネットワーク接続が必要な機能は、オフラインでは一部または全部を利用できません。</p>
+<h3 id="4-local-podcast-records-and-temporary-audio">4. 再生記録と文字起こしのタイムスタンプ</h3>
+<p>番組・エピソード情報、リソースの URL、公開された文字起こしの全文、ポッドキャストのメモ、再生位置、音量、一部の選択状態を Mac に保存します。アートワークも Mac にキャッシュします。コレクションウォールからポッドキャストを外しても、その再生記録やメモは残ります。</p>
+<p>catStudi は、必要に応じて音声をストリーミングします。配信者の文字起こしに利用可能なタイムスタンプがある場合は、選んだ箇所から聴き始めることができます。アプリが時間のずれを検出した場合や、ご自身でずれを報告した場合、そのエピソードでは段落からの再生と再生位置への自動追従を無効にします。引き続き文字起こしを読んだりメモを取ったりできます。ご自身で付けたずれの記録は Mac に保存します。</p>
+<h3 id="5-analytics-diagnostics-and-security">5. 利用状況の分析、診断、セキュリティ</h3>
+<p>現在のアプリには広告 SDK や解析 SDK が含まれておらず、利用統計やクラッシュレポートを開発者に自動送信する機能もありません。実行時エラーなどの診断情報が、アプリや OS によって Mac に記録されることがあります。システム設定で Apple に収集を許可した診断情報、ストアの記録、ご自身から提供された資料には、該当する設定やポリシーが適用されます。</p>
+<p>アプリは、書籍内のスクリプトや外部リソースの利用、任意のファイルパスへのアクセスを制限します。読書に必要な主要ライブラリはアプリに同梱し、ポッドキャスト機能は別途外部サービスに接続します。これらの対策によって完全な安全性が保証されるものではありません。ローカルデータにアプリ独自の暗号化は行いません。端末のアクセス権、ディスクの暗号化、バックアップは利用者と OS が管理します。</p>
+<h3 id="6-retention-deletion-and-data-loss">6. 保存、削除、データ消失</h3>
+<p>読書とポッドキャストに関する資料は主にアプリが管理するローカルストレージに保存します。書籍のメモとポッドキャストのメモは、画面上で個別に削除できます。現在のバージョンには、すべての書籍とポッドキャスト記録を一括で消去する操作はありません。アンインストール後も、サポートファイル、一時ファイル、システムのバックアップが残る場合があります。</p>
+<p>現在の実装では、ライブラリの索引を読み取れない場合や内容の検証に失敗した場合に、ライブラリを消去して再構築します。この処理で、同じ保存先にある書籍、ポッドキャスト、コレクションウォールの資料が削除される場合があります。利用者が削除するまでの保存を保証することはできません。大切な原本やメモは別途コピーを保管してください。</p>
+<p>ローカルデータをすべて整理するには、アプリを終了し、お使いのインストール環境に応じてサポートファイルと一時ファイルを管理してください。不明な点はお問い合わせください。開発者は、端末や個人のバックアップにのみ存在する資料を遠隔で閲覧・削除できません。選択したファイルへのアクセス許可を取り消しても、読み込み済みのコピーは自動削除されません。ポッドキャストの通信を止めるにはアプリを終了してください。</p>
+<h3 id="7-contacting-the-developer">7. 開発者へのお問い合わせ</h3>
+<p>メールをお送りいただくと、開発者は送信元アドレス、本文、ご自身で添付したファイルを受け取ります。これらは回答、不具合の調査、ご依頼への対応に使用します。無関係な書籍の全文、機微な内容を含むメモ、個人の写真は送らず、可能な限り架空のサンプルをお使いください。メールは、送信者と開発者がそれぞれ利用するメールサービスを経由します。</p>
+<p>お問い合わせに関する資料は、対応に必要な期間または適用法令が定める期間に限り保管します。開発者が保管するお問い合わせ資料について、下記のアドレスから照会、訂正、削除を求めることができます。法律上保管が必要な場合は、その事情をご説明します。</p>
+<h3 id="8-legal-documents-website">8. 法的文書を掲載するウェブサイト</h3>
+<p>このサイト自体は、解析スクリプト、広告、ログイン機能、トラッキング Cookie、外部フォントを使用していません。サイトは GitHub Pages での公開を想定しています。GitHub Pages で公開されたページにアクセスすると、GitHub はセキュリティのために訪問者の IP アドレスを記録・保存します。<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages によるデータ収集</a>と <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub のプライバシー声明</a>をご確認ください。これはアプリによるローカルの読書データの取扱いとは別のものです。</p>
+<h3 id="9-updates-and-contact">9. 更新とお問い合わせ先</h3>
+<p>機能やデータの取扱いに変更があった場合は、このページを更新します。簡体字中国語、繁体字中国語、英語、日本語、韓国語、ドイツ語、フランス語の各版は、同じ内容を伝えることを意図しています。記載の違いにお気づきの場合や、プライバシーに関するご質問・ご依頼は、yanhao wu 宛てに <a href="mailto:BloatMonster@163.com">BloatMonster@163.com</a> までお寄せください。</p><nav class="languages" aria-label="言語"><a href="../zh-Hans/#privacy" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/#privacy" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/#privacy" lang="en" hreflang="en">English</a><a href="../ja/#privacy" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../ko/#privacy" lang="ko" hreflang="ko">한국어</a><a href="../de/#privacy" lang="de" hreflang="de">Deutsch</a><a href="../fr/#privacy" lang="fr" hreflang="fr">Français</a></nav></section><section id="terms"><h2 id="terms-of-use">利用規約</h2>
+<p>本規約は、yanhao wu が提供する catStudi をご利用いただく際の基本条件を定めます。お問い合わせ先は <a href="mailto:BloatMonster@163.com">BloatMonster@163.com</a> です。</p>
+<h3 id="1-purpose-and-your-content">1. 利用目的と利用者のコンテンツ</h3>
+<p>catStudi は、Mac 用の EPUB・PDF リーダーです。文書の閲覧、ハイライト、メモの作成・整理、原文の該当箇所への移動に加えて、書斎、画像のコレクションウォール、ポッドキャストの機能を提供します。利用できる機能は、インストールしたバージョンや OS の対応状況によって異なります。</p>
+<p>書籍、メモ、画像などの資料の権利は、利用者または各権利者に帰属します。資料の読み込みによって開発者に所有権が移ることはありません。利用者は、資料を読み込み、保存、再生、利用するのに必要な権利を有している必要があります。著作権、プライバシーその他の権利を侵害すること、アクセス制御を回避すること、保護されたコンテンツを違法に入手することは認められません。アプリには DRM を解除する機能はありません。</p>
+<h3 id="2-checking-results-and-protecting-materials">2. 表示結果の確認と資料の保護</h3>
+<p>EPUB では再レイアウトによって書体、スタイル、複雑なレイアウトが変わることがあります。PDF のテキストレイヤーや OCR には誤り、欠落、読み順のずれが生じることがあります。原文の該当箇所へ戻れるかどうかは、文書と保存された位置情報に依存します。同じ文の繰り返し、版の違い、位置の不確かさによって移動に失敗する場合があります。最初に出現する文を推測で選んでも、正しい箇所を特定できたことにはなりません。実際に表示される原文、ハイライト、引用をご確認ください。</p>
+<p>アプリはすべての文書への対応を保証するものではなく、原本との照合は利用者ご自身で行ってください。大切な原本やメモは別途コピーを保管してください。現在のバージョンにはクラウド同期や開発者のサーバーからライブラリを復元する機能はありません。ローカルの索引を読み取れない場合や検証に失敗した場合、保存先を消去して再構築することがあります。データの保存、削除、消失については<a href="#privacy">プライバシーポリシー</a>をご覧ください。</p>
+<h3 id="3-external-resources-and-transactions">3. 外部コンテンツと取引</h3>
+<p>ポッドキャスト、公開された文字起こし、アートワーク、音声の提供は第三者に依存します。提供元が内容を変更・撤回したり、対象地域を制限したり、配信を終了したりすることがあります。アプリは、継続的な提供、正確性、特定の目的への適合性を保証しません。アプリを通じてアクセスできることは、再配布や商用利用の権利を与えるものではありません。第三者の条件が適用される場合もあります。通信料金は利用者の負担となります。</p>
+<p>本規約はアプリの価格、サブスクリプション、無料利用期間、返金条件を定めたり約束したりするものではありません。ストアでの取引には該当するストアの条件が適用されます。</p>
+<h3 id="4-licensing-privacy-and-support">4. ライセンス、プライバシー、サポート</h3>
+<p>アプリの利用許諾には、そのバージョンを入手した際に適用されるライセンス契約と配布経路の規則が適用されます。本ページがストアのアプリ利用許諾契約に代わることはありません。PDF.js などのコンポーネントのライセンスと著作権表示は、<a href="#licenses">サードパーティライセンス</a>に掲載しています。本規約は各ライセンスが直接付与する権利を制限するものではなく、catStudi 全体をオープンソース化するものでもありません。</p>
+<p>データの取扱いは<a href="#privacy">プライバシーポリシー</a>をご覧ください。使い方やプライバシーに関するご質問は、対応に必要な情報に限り <a href="mailto:BloatMonster@163.com">BloatMonster@163.com</a> へお送りください。開発者は端末にのみ保存されたライブラリを遠隔で閲覧・復元できません。</p>
+<h3 id="5-responsibility-updates-and-stopping-use">5. 責任、規約の更新、利用の終了</h3>
+<p>適用法令が認める範囲で、アプリは提供可能な場合に現状のまま提供されます。不具合や中断がないこと、個別の目的すべてに適合することは保証しません。法律上免除できない責任を排除することも、適用される消費者保護法が認める権利を制限することもありません。紛争には当事者間の関係に法律上適用される法令および紛争解決の規則が適用されます。本規約で別途特定の裁判管轄を指定するものではありません。</p>
+<p>利用者はアプリの利用を終了できます。利用をやめたりアンインストールしたりしても、サポートファイルやバックアップがすべて消去されるとは限りません。詳しくはプライバシーポリシーをご覧ください。本規約の重要な変更は本ページに掲載します。簡体字中国語、繁体字中国語、英語、日本語、韓国語、ドイツ語、フランス語の各版は同じ条件を示すことを意図しています。相違にお気づきの場合は yanhao wu までご連絡ください。</p><nav class="languages" aria-label="言語"><a href="../zh-Hans/#terms" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/#terms" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/#terms" lang="en" hreflang="en">English</a><a href="../ja/#terms" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../ko/#terms" lang="ko" hreflang="ko">한국어</a><a href="../de/#terms" lang="de" hreflang="de">Deutsch</a><a href="../fr/#terms" lang="fr" hreflang="fr">Français</a></nav></section><section id="licenses"><h2 id="third-party-licences">サードパーティライセンス</h2>
+<p>catStudi が同梱するコンポーネントとフォントの著作権表示およびライセンスの原文を以下に掲載します。説明は内容を把握するためのもので、上流のライセンス条件を変更したり、特定のコンポーネントのライセンスをアプリ全体に適用したりするものではありません。ライセンス原文は英語で、7 言語の各ページから同じ文書を参照できます。</p>
+<h3 id="1-pdfjs-56205">1. PDF.js 5.6.205</h3>
+<p>PDF.js は Mozilla とその貢献者が Apache License 2.0 に基づいて提供しています。著作権、ライセンス条件、特許に関する規定、免責事項の全文は <a href="../assets/licenses/pdfjs/LICENSE.txt">PDF.js のライセンス原文</a>をご覧ください。</p>
+<p>同梱のフォント、文字マップ、デコーダー、色に関するリソースにはそれぞれ個別のライセンスが適用されます。すべてを Apache-2.0 として扱うことはできません。</p>
+<ul><li>Adobe CMaps の<a href="../assets/licenses/pdfjs/cmaps/LICENSE.txt">著作権表示と BSD 3 条項形式のライセンス</a>。</li><li>Foxit / PDFium フォントの<a href="../assets/licenses/pdfjs/standard-fonts/LICENSE_FOXIT.txt">著作権表示と BSD 3 条項形式のライセンス</a>。</li><li>Liberation Sans 2.1.5 の <a href="../assets/licenses/pdfjs/standard-fonts/LICENSE_LIBERATION.txt">SIL Open Font License 1.1</a>。</li><li>QCMS の <a href="../assets/licenses/pdfjs/wasm/LICENSE_QCMS.txt">MIT ライセンス</a>および PDF.js QCMS ラッパーの <a href="../assets/licenses/pdfjs/wasm/LICENSE_PDFJS_QCMS.txt">MIT ライセンス</a>。</li><li>OpenJPEG の<a href="../assets/licenses/pdfjs/wasm/LICENSE_OPENJPEG.txt">著作権表示と BSD 2 条項形式のライセンス</a>および PDF.js OpenJPEG ラッパーの <a href="../assets/licenses/pdfjs/wasm/LICENSE_PDFJS_OPENJPEG.txt">BSD 2 条項形式のライセンス</a>。</li><li>JBIG2 の <a href="../assets/licenses/pdfjs/wasm/LICENSE_JBIG2.txt">PDFium の BSD と Apache-2.0 に関する表示</a>および PDF.js JBIG2 ラッパーの <a href="../assets/licenses/pdfjs/wasm/LICENSE_PDFJS_JBIG2.txt">Apache-2.0 に関する表示</a>。</li><li>ICC カラープロファイルの <a href="../assets/licenses/pdfjs/iccs/LICENSE.txt">CC0 1.0 原文</a>。</li></ul>
+<p>catStudi は PDF.js 5.6.205 を使用し、同梱の標準フォントのうち Liberation Sans の 4 ファイルを、SIL Open Font License 1.1 のバージョン 2.1.5 のフォントに置き換えています。置き換えたフォントのデータは改変していません。QCMS ラッパーには <a href="https://github.com/mozilla/pdf.js/pull/21747">Mozilla が訂正した MIT ライセンス原文</a>を使用しています。</p>
+<p>アプリ内の「サードパーティライセンス」にはライセンスと著作権表示の全文が収録され、オフラインでも閲覧、選択、コピーができます。PDF.js は WebKit との互換性のため、Promise.try の代替処理と内部の固定長フォントバッファーの転送処理を変更しています。XFA は無効です。独自のバイト範囲指定で読み取りが失敗した場合は、そのエラーをリーダーに返します。Three.js は、ジオメトリの準備とシャドウのアップロードに同じフレーム識別子を使うよう変更されています。</p>
+<h3 id="2-threejs-jszip-and-interface-fonts">2. Three.js、JSZip、画面表示用フォント</h3>
+<ul><li>Three.js 0.186.1 の著作権表示は Copyright © 2010–2026 three.js authors です。<a href="../assets/licenses/three/LICENSE.txt">MIT ライセンス</a>に基づき、一部変更したものを使用しています。</li><li>書斎の猫のシーンは Three.js 0.170.0 のアドオンを 4 つ使用し、同梱のコアライブラリに合わせてインポート先を変更しています。Copyright © 2010–2024 three.js authors（<a href="../assets/licenses/three/LICENSE_ADDONS_0170.txt">MIT ライセンス</a>）。</li><li>JSZip 3.10.1 の著作権表示は Copyright (c) 2009–2016 Stuart Knightley, David Duponchel, Franz Buchinger and António Afonso です。本アプリは MIT ライセンスを選択しています。<a href="../assets/licenses/jszip/LICENSE.txt">上流のライセンス全文</a>には MIT と GPLv3 のいずれかを選択できる旨の記載も含まれます。</li><li>Figtree の著作権表示は Copyright 2022 The Figtree Project Authors です。<a href="../assets/licenses/fonts/figtree-OFL.txt">SIL Open Font License 1.1</a> に基づき使用しています。</li><li>Inter の著作権表示は Copyright 2020 The Inter Project Authors です。<a href="../assets/licenses/fonts/inter-OFL.txt">SIL Open Font License 1.1</a> に基づき使用しています。</li></ul>
+<h3 id="3-scope-and-contact">3. 対象範囲とお問い合わせ</h3>
+<p>本節は、現在確認している主要な読書用ライブラリ、PDF.js の付属リソース、同梱フォントを対象とします。利用者が読み込んだ電子書籍や画像、第三者が提供するポッドキャスト、文字起こし、アートワークには各権利者の許諾が適用されます。ここに記載されたコンポーネントのライセンスは、それらのコンテンツの再配布権を付与するものではありません。</p>
+<p>著作権表示の保持、配布、変更の表示、ソースコードの提供やその方法などの要件については、各ライセンス原文が適用されます。このページの公開だけで、配布するソフトウェアに関するすべての義務が履行されたことを示すものではありません。ライセンスについては yanhao wu 宛てに <a href="mailto:BloatMonster@163.com">BloatMonster@163.com</a> までお問い合わせください。</p><nav class="languages" aria-label="言語"><a href="../zh-Hans/#licenses" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/#licenses" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/#licenses" lang="en" hreflang="en">English</a><a href="../ja/#licenses" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../ko/#licenses" lang="ko" hreflang="ko">한국어</a><a href="../de/#licenses" lang="de" hreflang="de">Deutsch</a><a href="../fr/#licenses" lang="fr" hreflang="fr">Français</a></nav></section></main><footer><p>提供者　yanhao wu</p><p>お問い合わせ　BloatMonster@163.com</p></footer></div></body>
+</html>
